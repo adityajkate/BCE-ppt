@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generative Artificial Intelligence (AI)</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        color: #ffffff;
+        overflow: hidden;
+      }
+      .slide {
+        width: 1280px;
+        min-height: 720px;
+        position: relative;
+        background: linear-gradient(
+            135deg,
+            rgba(10, 15, 40, 0.9),
+            rgba(30, 15, 60, 0.85)
+          ),
+          url("https://sfile.chatglm.cn/images-ppt/b1e78bd0c994.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+      }
+      .content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-size: 72px;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        background: linear-gradient(90deg, #ffffff, #a78bfa);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        letter-spacing: -1px;
+      }
+      .subtitle {
+        font-size: 24px;
+        font-weight: 300;
+        color: #e0e0ff;
+        margin-bottom: 3rem;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        opacity: 0.9;
+      }
+      .authors-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        max-width: 900px;
+        margin-top: 2rem;
+      }
+      .author {
+        font-size: 18px;
+        padding: 0.75rem 1.5rem;
+        background-color: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(5px);
+        border-radius: 50px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .author:hover {
+        background-color: rgba(167, 139, 250, 0.2);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+      .divider {
+        width: 150px;
+        height: 4px;
+        background: linear-gradient(90deg, #a78bfa, #7c3aed);
+        margin: 0 auto 2rem;
+        border-radius: 2px;
+      }
+      .icon-container {
+        margin-bottom: 2rem;
+      }
+      .glow {
+        animation: glow 2s infinite alternate;
+      }
+      @keyframes glow {
+        from {
+          text-shadow: 0 0 5px #a78bfa, 0 0 10px #a78bfa;
+        }
+        to {
+          text-shadow: 0 0 10px #a78bfa, 0 0 20px #7c3aed;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide">
+      <div class="content">
+        <div class="icon-container">
+          <i class="fas fa-brain text-5xl text-purple-400 glow"></i>
+        </div>
+        <h1 class="title">Generative AI</h1>
+        <div class="divider"></div>
+        <p class="subtitle">Artificial Intelligence That Creates</p>
+
+        <div class="authors-container">
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Aditya Kate
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Azra Attar
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Laxmikant Koli
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Ronit Amberkar
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Roshan Ahire
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Shaily Gupta
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Tanmay Harmalkar
+          </div>
+          <div class="author">
+            <i class="fas fa-user-circle text-purple-300"></i> Vaishnavi Jadhav
+          </div>
+        </div>
+      </div>
+    </div>
+  <script src="slides-nav.js"></script>
+</body>
+</html>

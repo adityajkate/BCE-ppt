@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What is Generative Artificial Intelligence (AI)?</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        color: #ffffff;
+        overflow: hidden;
+      }
+      .slide {
+        width: 1280px;
+        min-height: 720px;
+        position: relative;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        display: flex;
+        flex-direction: column;
+      }
+      .content {
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 2rem;
+      }
+      .title {
+        font-family: "Montserrat", sans-serif;
+        font-size: 40px;
+        font-weight: 800;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        background: linear-gradient(90deg, #ffffff, #a78bfa);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        letter-spacing: -0.5px;
+      }
+      .main-container {
+        display: flex;
+        flex-grow: 1;
+        gap: 2rem;
+      }
+      .left-content {
+        flex: 3;
+        display: flex;
+        flex-direction: column;
+      }
+      .right-content {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+      .definition-box {
+        background-color: rgba(167, 139, 250, 0.1);
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+        border-left: 4px solid #a78bfa;
+      }
+      .definition-title {
+        font-family: "Montserrat", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        color: #a78bfa;
+      }
+      .definition-text {
+        font-size: 20px;
+        line-height: 1.4;
+      }
+      .features-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+      }
+      .feature-item {
+        background-color: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 1rem;
+        display: flex;
+        align-items: flex-start;
+      }
+      .feature-icon {
+        color: #a78bfa;
+        margin-right: 0.75rem;
+        margin-top: 0.25rem;
+        flex-shrink: 0;
+      }
+      .feature-text {
+        font-size: 18px;
+        line-height: 1.3;
+      }
+      .examples-container {
+        background-color: rgba(255, 255, 255, 0.05);
+        border-radius: 12px;
+        padding: 1.5rem;
+        flex-grow: 1;
+      }
+      .examples-title {
+        font-family: "Montserrat", sans-serif;
+        font-size: 22px;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        color: #a78bfa;
+      }
+      .examples-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+      }
+      .example-item {
+        display: flex;
+        align-items: center;
+      }
+      .example-icon {
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(167, 139, 250, 0.2);
+        border-radius: 50%;
+        margin-right: 0.75rem;
+        flex-shrink: 0;
+      }
+      .example-content {
+        display: flex;
+        flex-direction: column;
+      }
+      .example-name {
+        font-weight: 600;
+        font-size: 18px;
+      }
+      .example-desc {
+        color: #d1d5db;
+        font-size: 14px;
+      }
+      .image-container {
+        border-radius: 12px;
+        overflow: hidden;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(255, 255, 255, 0.05);
+      }
+      .image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .highlight {
+        color: #a78bfa;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide">
+      <div class="content">
+        <h1 class="title">What is Generative Artificial Intelligence (AI)?</h1>
+
+        <div class="main-container">
+          <div class="left-content">
+            <div class="definition-box">
+              <div class="definition-title">Core Concept</div>
+              <div class="definition-text">
+                AI that
+                <span class="highlight">creates new content</span> rather than
+                just analyzing existing data
+              </div>
+            </div>
+
+            <div class="features-grid">
+              <div class="feature-item">
+                <i class="fas fa-plus-circle feature-icon"></i>
+                <div class="feature-text">
+                  <span class="highlight">Creates</span> text, images, audio,
+                  video, code
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <i class="fas fa-exchange-alt feature-icon"></i>
+                <div class="feature-text">
+                  <span class="highlight">Generates</span> original outputs vs.
+                  classifying
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <i class="fas fa-database feature-icon"></i>
+                <div class="feature-text">
+                  <span class="highlight">Learns</span> from vast datasets
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <i class="fas fa-brain feature-icon"></i>
+                <div class="feature-text">
+                  <span class="highlight">Powered</span> by deep learning models
+                </div>
+              </div>
+            </div>
+
+            <div class="examples-container">
+              <div class="examples-title">Key Examples</div>
+
+              <div class="examples-grid">
+                <div class="example-item">
+                  <div class="example-icon">
+                    <i class="fas fa-comments"></i>
+                  </div>
+                  <div class="example-content">
+                    <div class="example-name">ChatGPT</div>
+                    <div class="example-desc">Human-like conversations</div>
+                  </div>
+                </div>
+
+                <div class="example-item">
+                  <div class="example-icon">
+                    <i class="fas fa-image"></i>
+                  </div>
+                  <div class="example-content">
+                    <div class="example-name">DALL·E</div>
+                    <div class="example-desc">Images from text</div>
+                  </div>
+                </div>
+
+                <div class="example-item">
+                  <div class="example-icon">
+                    <i class="fas fa-music"></i>
+                  </div>
+                  <div class="example-content">
+                    <div class="example-name">MusicLM</div>
+                    <div class="example-desc">Music from prompts</div>
+                  </div>
+                </div>
+
+                <div class="example-item">
+                  <div class="example-icon">
+                    <i class="fas fa-code"></i>
+                  </div>
+                  <div class="example-content">
+                    <div class="example-name">GitHub Copilot</div>
+                    <div class="example-desc">Code from inputs</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-content">
+            <div class="image-container">
+              <img
+                src="https://sfile.chatglm.cn/images-ppt/c51679798b0e.jpg"
+                alt="Generative AI model processing multimodal input output"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  <script src="slides-nav.js"></script>
+</body>
+</html>
